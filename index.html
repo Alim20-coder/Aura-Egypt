@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAura Egypt | Discover Ancient Egypt</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Modal -->
+    <div id="imageModal" class="modal">
+        <div class="modal-box">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="modalImg">
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container nav-flex">
+            <div class="logo-area">
+                <img src="images/logo.png" alt="Logo" class="logo-img">
+                <h5 class="logo-text">Aura <span>Egypt</span></h5>
+            </div>
+
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#tours">Tours</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact" class="nav-cta-btn">Book Now</a>
+            </nav>
+
+            <div class="menu-toggle" id="mobile-menu-icon">&#9776;</div>
+        </div>
+    </header>
+    <!-- HERO SECTION -->
+    <section id="home" class="history-hero">
+        <div class="hero-bg-wrapper">
+            <img src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80"
+                alt="Egypt Background" class="hero-zoom-img">
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="fade-in">Discover the Magic of Ancient Egypt</h1>
+            <p class="fade-in-delay">Step into a world where history breathes and legends come alive. SAura Egypt takes you on an unforgettable journey through the land of pharaohs, gods, and timeless wonders — from the iconic Pyramids of Giza to the mystical temples of Upper Egypt. Let every stone tell its story.</p>
+            <div class="hero-btns">
+                <a href="#tours" class="main-btn pulse">Explore Our Tours</a>
+                <a href="#contact" class="outline-btn">Plan My Trip</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: POPULAR TOURS -->
+    <section id="tours" class="tours-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Experience Egypt</span>
+                <h2>Our Popular Tours</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="tours-grid">
+
+                <!-- Card 1: The Pyramids of Giza -->
+                <div class="tour-card" data-aos="fade-up">
+                    <div class="tour-img-box">
+                        <img src="images/p1.webp" alt="Pyramids of Giza">
+                    </div>
+                    <div class="tour-content">
+                        <h3>The Pyramids of Giza</h3>
+                        <p>Marvel at the last surviving wonder of the ancient world. These colossal limestone structures were built as eternal tombs for the Pharaohs Khufu, Khafre, and Menkaure over 4,500 years ago. Our expert guides reveal the engineering mysteries, celestial alignments, and fascinating history behind these iconic monuments that have captivated humanity for millennia.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Luxor Temple -->
+                <div class="tour-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-img-box">
+                        <img src="images/p2.webp" alt="Luxor Temple">
+                    </div>
+                    <div class="tour-content">
+                        <h3>Luxor Temple</h3>
+                        <p>Standing majestically on the east bank of the Nile, Luxor Temple was built around 1400 BCE and dedicated to the rejuvenation of kingship. Walk through avenues of sphinxes, towering obelisks, and beautifully preserved colossal statues as our knowledgeable guides narrate the stories of Amenhotep III and Ramses II who shaped this breathtaking monument.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Karnak Temple Complex -->
+                <div class="tour-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-img-box">
+                        <img src="images/p3.webp" alt="Karnak Temple">
+                    </div>
+                    <div class="tour-content">
+                        <h3>Karnak Temple Complex</h3>
+                        <p>The world's largest religious complex spans over 100 hectares and was constructed over 2,000 years by successive pharaohs. The legendary Great Hypostyle Hall, with its 134 towering columns, is one of the most awe-inspiring spaces ever created by human hands. Experience the nightly Sound & Light Show that brings the gods and pharaohs back to life.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 4: The Great Sphinx -->
+                <div class="tour-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-img-box">
+                        <img src="images/p4.webp" alt="The Great Sphinx">
+                    </div>
+                    <div class="tour-content">
+                        <h3>The Great Sphinx of Giza</h3>
+                        <p>The Great Sphinx is one of the world's largest and oldest statues, carved from a single piece of limestone and believed to represent Pharaoh Khafre. At 73 meters long and 20 meters high, this mythical guardian has watched over the Giza Plateau for over 4,500 years. Discover its hidden chambers, astronomical significance, and the legends of its lost nose.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 5: Grand Egyptian Museum -->
+                <div class="tour-card" data-aos="fade-up">
+                    <div class="tour-img-box">
+                        <img src="images/p5.webp" alt="GEM Museum">
+                    </div>
+                    <div class="tour-content">
+                        <h3>Grand Egyptian Museum</h3>
+                        <p>The world's largest archaeological museum sits just 2 km from the Great Pyramids and houses over 100,000 artefacts spanning 5,000 years of Egyptian civilization. The crown jewel is the complete, unspoiled treasure of Tutankhamun — including his legendary golden death mask. Our guided tours ensure you never miss a single breathtaking exhibit in this architectural masterpiece.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 6: Citadel of Salah El-Din -->
+                <div class="tour-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tour-img-box">
+                        <img src="images/p6.webp" alt="Salah El-Din Citadel">
+                    </div>
+                    <div class="tour-content">
+                        <h3>Citadel of Salah El-Din</h3>
+                        <p>Perched atop the Muqattam Hills, this medieval Islamic fortress was built in 1183 by the great warrior Salah El-Din to protect Cairo from Crusader attacks. Today it offers panoramic views of the entire city and is home to the stunning Alabaster Mosque of Muhammad Ali — one of the finest examples of Ottoman architecture in Egypt. A must-visit for history lovers.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 7: Qaitbay Citadel -->
+                <div class="tour-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tour-img-box">
+                        <img src="images/p7.webp" alt="Qaitbay Citadel">
+                    </div>
+                    <div class="tour-content">
+                        <h3>Qaitbay Citadel</h3>
+                        <p>Built in 1477 by Sultan Qaitbay on the very site of the ancient Lighthouse of Alexandria — one of the Seven Wonders of the Ancient World — this magnificent fortress guards the Mediterranean coast. Explore its towers, ramparts, and the small mosque within its walls, while enjoying breathtaking sea views that once inspired ancient Greek and Roman travellers.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 8: Egyptian Museum, Cairo -->
+                <div class="tour-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tour-img-box">
+                        <img src="images/p8.webp" alt="Egyptian Museum">
+                    </div>
+                    <div class="tour-content">
+                        <h3>Egyptian Museum, Cairo</h3>
+                        <p>Opened in 1902 in the heart of Tahrir Square, the Egyptian Museum is the world's oldest and most celebrated repository of Pharaonic history. With over 170,000 artefacts across two floors, it holds everything from colossal royal sarcophagi to delicate gilded jewellery. Our guided tours bring you up close with mummies of Egypt's greatest rulers including Ramses II and Seti I.</p>
+                        <button class="btn-book"
+                            onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">Book
+                            Now</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- TOP DESTINATIONS SECTION -->
+    <section id="destinations" class="destinations-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Travel Guide</span>
+                <h2>Top Destinations in Egypt</h2>
+                <div class="header-line"></div>
+                <p class="section-desc">Egypt is a land of extraordinary contrasts — where ancient temples stand beside modern cities, golden deserts meet turquoise seas, and every destination tells a story thousands of years in the making. From the bustling streets of Islamic Cairo to the serene banks of the Nile in Aswan, our curated destination guide highlights the very best experiences this timeless country has to offer. Let SphinxTrail be your compass through one of the world's greatest civilizations.</p>
+            </div>
+
+            <div class="destinations-grid">
+
+                <!-- Destination 1: Cairo (Main) -->
+                <div class="dest-card large" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1572252009286-268acec5ca0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+                        alt="Old Cairo">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="loc-tag">Cairo</span>
+                            <h3>Khan el-Khalili &amp; Islamic Cairo</h3>
+                            <p>Lose yourself in the winding alleyways of Khan el-Khalili, Cairo's legendary medieval bazaar that has buzzed with merchants and travellers since 1382. Smell the spices, admire hand-crafted copper lanterns, sip traditional mint tea, and soak in the call to prayer echoing from centuries-old minarets. A sensory journey unlike anywhere else on Earth.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 2: Luxor -->
+                <div class="dest-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1590274853856-f22d5ee3d228?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Luxor">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="loc-tag">Upper Egypt</span>
+                            <h3>The Valley of the Kings</h3>
+                            <p>Hidden deep within the limestone cliffs of Luxor's west bank, the Valley of the Kings contains 63 royal tombs including the legendary resting place of Tutankhamun. Descend into elaborately painted burial chambers and witness the breathtaking artistry of ancient Egyptian funerary art — walls glowing with hieroglyphs, gods, and visions of the afterlife.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 3: Red Sea -->
+                <div class="dest-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Sharm El Sheikh">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="loc-tag">Red Sea</span>
+                            <h3>Sharm El Sheikh Resorts</h3>
+                            <p>Nestled between golden desert mountains and the dazzling Red Sea, Sharm El Sheikh is a world-class beach destination renowned for its coral reefs, vibrant marine life, and luxury resorts. Whether you're snorkelling with colourful fish at Ras Mohammed National Park or unwinding by an infinity pool, Sharm El Sheikh is the perfect complement to any Egypt tour.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 4: Nile Cruise -->
+                <div class="dest-card" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="images/p15.webp"
+                        alt="Nile River">
+                    <div class="dest-overlay">
+                        <div class="dest-info">
+                            <span class="loc-tag">Nile River</span>
+                            <h3>Luxury Nile Cruises</h3>
+                            <p>Drift along the world's longest river aboard a beautifully appointed cruise ship, watching ancient temples glide past your window as the sun sets over the Nile in shades of amber and gold. Our curated Nile cruises between Luxor and Aswan stop at Edfu, Kom Ombo, and Philae — giving you an unrivalled immersion into 5,000 years of living history from the comfort of a floating palace.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- FAQ SECTION -->
+    <section id="faq" class="faq-section section-padding">
+        <div class="container small-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Information</span>
+                <h2>Frequently Asked Questions</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="faq-accordion">
+
+                <!-- Item 1 -->
+                <div class="faq-item" data-aos="fade-up">
+                    <div class="faq-question">
+                        <h3>What is included in the tours?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All SAura Egypt include private or group round-trip airport transfers, carefully selected hotel accommodation (3-star, 4-star, or 5-star options based on your package), fully licensed and experienced Egyptologist guides, all entrance fees to the sites mentioned in the itinerary, daily breakfast (some packages include full board), and comfortable air-conditioned vehicles for all land transfers. Shopping stops and personal expenses are not included unless stated. We pride ourselves on total transparency — no hidden fees, ever.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="50">
+                    <div class="faq-question">
+                        <h3>How do I book?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Booking with SphinxTrail is quick and easy. Simply fill out our online booking form on this website, choosing your preferred tour, travel dates, and group size. Our travel specialists will contact you within 2 hours to confirm availability, discuss customization options, and guide you through the secure payment process. You can also reach us directly via WhatsApp for instant assistance — our team is available 24/7, seven days a week, including holidays. A 20% deposit confirms your booking, with the balance payable 30 days before your tour date.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>Are the tours family-friendly?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Family travel is at the heart of what we do at SphinxTrail. All our tours are carefully designed to accommodate families with children of all ages, from curious toddlers to teenagers. We offer child-friendly pacing, engaging storytelling guides who make history fun and interactive for young minds, priority access to avoid long queues, dedicated rest stops, and flexible itineraries so you can adjust the schedule to suit your family's energy levels. Special kids' meals and baby-friendly hotel arrangements can also be arranged on request.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="faq-question">
+                        <h3>Do I need travel insurance?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We strongly advise purchasing comprehensive travel insurance before any international trip. A good policy will protect you against trip cancellations, medical emergencies, lost baggage, and unforeseen travel disruptions. While travel insurance is not a mandatory requirement for booking with SphinxTrail, it provides invaluable peace of mind, especially for longer itineraries that include Nile cruises or multi-city tours. We can recommend reputable insurance providers if you need guidance on choosing the right plan for your trip.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>What is the cancellation policy?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We understand that travel plans can change unexpectedly. Cancellations made 14 or more days before your tour start date receive a full refund minus a small processing fee. Cancellations between 7–13 days prior receive a 50% refund. Cancellations within 7 days of the tour are non-refundable, but we will do our best to reschedule your trip to a future date at no extra cost. Special cancellation conditions may apply to luxury Nile cruises and private charter packages — please review the specific terms in your booking confirmation for full details.</p>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="250">
+                    <div class="faq-question">
+                        <h3>Are meals included?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Meal inclusions vary by package. Our premium and luxury tours typically include daily breakfast and either half-board (breakfast + dinner) or full-board (all three meals). Budget-friendly tours usually include breakfast only. All meals are served at carefully selected restaurants and hotels that meet our strict quality and hygiene standards. We can accommodate vegetarian, vegan, gluten-free, halal, and other dietary requirements — simply let us know at the time of booking and our team will ensure every meal is perfectly tailored to your needs.</p>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>Can I customize my tour?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes — customization is one of our greatest strengths! Every traveller is different, and we believe your journey should reflect your unique interests and pace. Whether you want to spend extra time at a specific temple, add a hot air balloon ride over Luxor at sunrise, include a desert safari in the White Desert, or combine your Egypt tour with a beach holiday in Sharm El Sheikh, our travel designers are here to make it happen. Simply tell us your dream itinerary and we will craft a bespoke private tour that fits your budget and timeline perfectly.</p>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="350">
+                    <div class="faq-question">
+                        <h3>What languages are the tours available in?</h3>
+                        <span class="faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our tours are conducted primarily in English and Arabic, with native-speaking Egyptologist guides who are passionate storytellers. For non-English speaking travellers, we offer professional guides fluent in Spanish, French, German, Italian, Russian, Chinese, and Japanese — available on request and subject to advance booking. All our guides hold official licenses from the Egyptian Ministry of Tourism and Antiquities and receive ongoing training to ensure the highest standard of historical accuracy and guest experience.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HERITAGE SITES SECTION -->
+    <section id="heritage" class="heritage-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle"> Discovery </span>
+                <h2>Ancient Heritage Sites</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="heritage-grid">
+                <!-- Site 1: Giza Pyramids -->
+                <div class="heritage-card" data-aos="fade-up">
+                    <div class="card-img-holder">
+                        <img src="images/p9.webp" alt="Giza Pyramids">
+                        <div class="card-overlay-btn">
+                        </div>
+                    </div>
+                    <div class="heritage-card-info">
+                        <h3>Giza Pyramids</h3>
+                        <p>The Pyramids of Giza are the crown jewel of ancient Egyptian civilization and the only surviving member of the original Seven Wonders of the Ancient World. Built during the Fourth Dynasty of the Old Kingdom, these monumental tombs were constructed with extraordinary precision using millions of limestone and granite blocks. A UNESCO World Heritage Site since 1979, the Giza complex continues to inspire wonder and scientific fascination in equal measure. Our expert-guided tours reveal the latest archaeological discoveries, celestial alignments, and engineering secrets that still puzzle modern scientists.</p>
+                      
+                    </div>
+                </div>
+
+                <!-- Site 2: Karnak Temple -->
+                <div class="heritage-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-img-holder">
+                        <img src="images/p10.webp" alt="Karnak Temple">
+                        <div class="card-overlay-btn">
+                        </div>
+                    </div>
+                    <div class="heritage-card-info">
+                        <h3>Karnak Temple</h3>
+                        <p>Karnak is not simply a temple — it is an entire sacred city that grew organically over 2,000 years as each new pharaoh sought to leave their mark on this holiest of sites. Dedicated primarily to the god Amun-Ra, the complex covers over 100 hectares and includes multiple sanctuaries, obelisks, and the magnificent Great Hypostyle Hall — a forest of 134 towering columns covered floor-to-ceiling in hieroglyphs. The Avenue of Sphinxes connecting Karnak to Luxor Temple, recently restored to its full 3km glory, is an unmissable historical treasure.</p>
+                      
+                    </div>
+                </div>
+
+                <!-- Site 3: Abu Simbel -->
+                <div class="heritage-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-img-holder">
+                        <img src="images/p11.webp" alt="Abu Simbel">
+                        <div class="card-overlay-btn">
+                            
+                        </div>
+                    </div>
+                    <div class="heritage-card-info">
+                        <h3>Abu Simbel</h3>
+                        <p>Carved directly into a sandstone cliff by Ramses the Great around 1264 BCE, the twin temples of Abu Simbel represent the absolute pinnacle of ancient Egyptian architectural ambition. The four colossal seated statues of Ramses II at the entrance stand 20 metres tall, gazing eternally across the Nile. What makes Abu Simbel especially remarkable is that the entire complex was physically relocated in the 1960s to save it from rising waters — one of the greatest engineering feats of the 20th century — making it a UNESCO treasure twice over.</p>
+                      
+                    </div>
+                </div>
+
+                <!-- Site 4: Luxor Temple -->
+                <div class="heritage-card" data-aos="fade-up">
+                    <div class="card-img-holder">
+                        <img src="images/p12.webp" alt="Luxor Temple">
+                        <div class="card-overlay-btn">
+                         
+                        </div>
+                    </div>
+                    <div class="heritage-card-info">
+                        <h3>Luxor Temple</h3>
+                        <p>Unlike most Egyptian temples dedicated to gods, Luxor Temple was built for the celebration of the royal Ka — the divine spirit of kingship. Founded by Amenhotep III around 1400 BCE and expanded by Ramses II, it sits at the heart of what the ancients called Waset, the most powerful city in the ancient world. The temple is stunning at night when floodlights illuminate its towering pylons and obelisks, creating a magical atmosphere that transports visitors back 3,400 years in an instant.</p>
+                      
+                    </div>
+                </div>
+
+                <!-- Site 5: Hatshepsut Temple -->
+                <div class="heritage-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-img-holder">
+                        <img src="images/p13.webp" alt="Hatshepsut Temple">
+                        <div class="card-overlay-btn">
+                        </div>
+                    </div>
+                    <div class="heritage-card-info">
+                        <h3>Hatshepsut Temple</h3>
+                        <p>The Mortuary Temple of Hatshepsut — Egypt's most powerful female pharaoh — is one of the most architecturally sophisticated monuments of the ancient world. Rising in three elegant colonnaded terraces against the sheer limestone cliffs of Deir el-Bahari, it was designed by the royal architect Senenmut around 1479 BCE. Dedicated to the god Amun, the temple celebrated Hatshepsut's divine birth and legendary trading expeditions to the Land of Punt, depicted in beautifully preserved painted reliefs that still dazzle visitors today.</p>
+                   
+                    </div>
+                </div>
+
+                <!-- Site 6: Philae Temple -->
+                <div class="heritage-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-img-holder">
+                        <img src="images/p14.webp" alt="Philae Temple">
+                        
+                    </div>
+                    <div class="heritage-card-info">
+                        <h3>Philae Temple</h3>
+                        <p>The Temple of Isis on the island of Philae is perhaps Egypt's most romantically situated ancient monument, rising dramatically from the turquoise waters of Lake Nasser near Aswan. Built during the Ptolemaic and Roman periods, Philae was the last active site of ancient Egyptian religion — its final hieroglyphic inscription was made as late as 394 CE. Like Abu Simbel, the temple was relocated stone by stone to save it from the rising Nile waters. Today it hosts a mesmerising Sound &amp; Light Show on the water each evening.</p>
+                  
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-wrapper" data-aos="fade-up">
+
+                <div class="contact-info-side">
+                    <span class="info-subtitle">Get in Touch</span>
+                    <h2>Ready for <span class="gold-text">Adventure?</span></h2>
+                    <p>Whether you're dreaming of standing before the Great Pyramids at sunrise, sailing the Nile on a luxury cruise, or exploring the hidden tombs of the Valley of the Kings — SAura Egypt is here to make it happen. Our passionate team of travel specialists and licensed Egyptologist guides are ready to craft the perfect itinerary for you. Reach out today and take the first step towards the journey of a lifetime.</p>
+
+                    <div class="contact-methods">
+                        <div class="method-item">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div class="method-details">
+                                <h4>Email Us</h4>
+                                <p>info@sphinxtrail.com</p>
+                            </div>
+                        </div>
+                        <div class="method-item">
+                            <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                            <div class="method-details">
+                                <h4>Call Us</h4>
+                                <p>+20 123 456 7890</p>
+                            </div>
+                        </div>
+                        <div class="method-item">
+                            <div class="icon-box"><i class="fas fa-location-dot"></i></div>
+                            <div class="method-details">
+                                <h4>Visit Us</h4>
+                                <p>Giza Plateau, Cairo, Egypt</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-side">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-side">
+                    <form id="contactForm" class="modern-form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="input-group">
+                            <textarea name="message" placeholder="Tell us about your dream trip..." rows="5"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn pulse">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- MAIN FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+
+            <div class="footer-col brand-col">
+                <div class="footer-logo">
+                    <img src="./imgggg1.jpeg" alt="SphinxTrail">
+                    <h3>SphinxTrail<span>Tours</span></h3>
+                </div>
+                <p>SAura Egypt is Egypt's premier travel company, dedicated to delivering extraordinary journeys through one of the world's greatest civilizations. Since our founding, we have helped thousands of travellers from over 60 countries experience the magic of the Pyramids, the Nile, and the temples of Upper Egypt — all with the care, expertise, and passion that sets us apart. Your adventure of a lifetime starts here.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#tours"><i class="fas fa-chevron-right"></i> Our Tours</a></li>
+                    <li><a href="#heritage"><i class="fas fa-chevron-right"></i> Heritage Sites</a></li>
+                    <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+                    <li><a href="#faq"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Giza Plateau, Cairo, Egypt</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+20 123 456 7890</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>info@sphinxtrail.com</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get the latest tour offers and historical news.</p>
+                <form class="footer-newsletter">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="bottom-flex">
+                    <p>&copy; 2026 <span>SAura Egypt</span>. All Rights Reserved.</p>
+                    <p>Designed by <a href="https://www.facebook.com/profile.php?id=100090592885243&mibextid=ZbWKwL"
+                            target="_blank" class="designer-link">GMT WEB</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Buttons -->
+    <div class="contact-buttons">
+        <a href="https://wa.me/+201125390934" target="_blank" class="whatsapp-btn pulse">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+201125390934" class="phone-btn">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
